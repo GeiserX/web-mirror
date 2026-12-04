@@ -10,6 +10,7 @@
   <a href="https://github.com/GeiserX/web-mirror/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/GeiserX/web-mirror/tests.yml?style=flat-square&label=tests" alt="Tests"></a>
   <a href="https://github.com/GeiserX/web-mirror/blob/main/LICENSE"><img src="https://img.shields.io/github/license/GeiserX/web-mirror?style=flat-square" alt="License"></a>
   <a href="https://codecov.io/gh/GeiserX/web-mirror"><img src="https://img.shields.io/codecov/c/github/GeiserX/web-mirror?style=flat-square" alt="Coverage"></a>
+  <a href="https://owndata.club/projects/wayback-archive/"><img src="https://owndata.club/assets/badge/member.svg" alt="Member of OwnDataClub"></a>
 </p>
 
 The site and the page list are set in the code, not by a setting: `src/main2.py` ships with the placeholder domain `www.place.holder` and a one-page list (line 34), so you edit it before you build. It runs in Docker and writes the copy to `/data`.
