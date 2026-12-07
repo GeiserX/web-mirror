@@ -10,7 +10,7 @@ web-mirror is free and open source, built and maintained by one developer. These
 |---|---|---|
 | [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | a Linux VPS to run web-mirror with Docker and serve copies with nginx | 20% off your first plan (code `ZETQINFOOMAB`) |
 | [Railway](https://railway.com?referralCode=QfZlHJ) | running Docker containers as a managed service | $20 starter credit |
-| [pCloud](https://partner.pcloud.com/r/159820) | encrypted cloud storage and WebDAV backup target for mirrored sites | free 10 GB tier, lifetime and recurring plans |
+| [pCloud](https://partner.pcloud.com/r/159820) | encrypted cloud storage and WebDAV backup target for mirrored sites | up to 10 GB free, lifetime and recurring plans |
 
 See all affiliate offers and ways to support GeiserX on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
 
