@@ -80,6 +80,16 @@ The run above is the [Getting started](getting-started.md) path against `https:/
 - Something else: open an [issue](https://github.com/GeiserX/web-mirror/issues). A security problem goes through the [security policy](https://github.com/GeiserX/web-mirror/blob/main/SECURITY.md), never a public issue.
 - Running the tests and releasing: [Development](development.md). The other web-archiving tools: [Related projects](related.md).
 
+## Support this project
+
+**Disclosure.** The hosting and storage links below are affiliate links: if you sign up through them, the maintainer earns a commission at no extra cost to you.
+
+- Host your Docker and nginx stack on [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) (20% off your first plan, code `ZETQINFOOMAB`) or [Railway](https://railway.com?referralCode=QfZlHJ) ($20 starter credit), or back up mirrored archives to [pCloud](https://partner.pcloud.com/r/159820) (free 10 GB tier, encrypted cloud storage and WebDAV backup target).
+- Run [CashPilot](https://github.com/GeiserX/CashPilot) on idle machines to manage passive-income services; earnings depend on your country, ISP and hardware, and its referral links support GeiserX projects too.
+- Star the repository or sponsor directly on [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+
+Full details are on [Support this project](support.md), and all active offers are listed at [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
+
 ## License
 
 web-mirror is released under the [GPL-3.0-or-later](https://github.com/GeiserX/web-mirror/blob/main/LICENSE) license. It is built on [Playwright](https://playwright.dev/python/) and [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/).
