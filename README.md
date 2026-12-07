@@ -68,7 +68,7 @@ The full documentation is at [geiserx.github.io/web-mirror](https://geiserx.gith
 
 - [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): 20% off your first plan (code `ZETQINFOOMAB`) for a Linux VPS to run scheduled mirrors and serve copies with nginx.
 - [Railway](https://railway.com?referralCode=QfZlHJ): $20 starter credit for managed Docker container hosting.
-- [pCloud](https://partner.pcloud.com/r/159820): encrypted cloud storage and WebDAV backup target (free 10 GB tier, lifetime and recurring plans) for storing mirrored archives.
+- [pCloud](https://partner.pcloud.com/r/159820): encrypted cloud storage and WebDAV backup target (up to 10 GB free, lifetime and recurring plans) for storing mirrored archives.
 
 Full details are on the [Support this project](https://geiserx.github.io/web-mirror/support/) docs page, and all active offers are listed at [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
 
