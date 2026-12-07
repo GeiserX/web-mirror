@@ -82,13 +82,7 @@ The run above is the [Getting started](getting-started.md) path against `https:/
 
 ## Support this project
 
-**Disclosure.** The hosting and storage links below are affiliate links: if you sign up through them, the maintainer earns a commission at no extra cost to you.
-
-- Host your Docker and nginx stack on [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) (20% off your first plan, code `ZETQINFOOMAB`), run the mirror container alone on [Railway](https://railway.com?referralCode=QfZlHJ) ($20 starter credit; a Railway volume attaches to one service, so the shared nginx setup needs a VPS), or back up mirrored archives to [pCloud](https://partner.pcloud.com/r/159820) (up to 10 GB free, encrypted cloud storage and WebDAV backup target).
-- Run [CashPilot](https://github.com/GeiserX/CashPilot) on idle machines to manage passive-income services; earnings depend on your country, ISP and hardware, and its referral links support GeiserX projects too.
-- Star the repository or sponsor directly on [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
-
-Full details are on [Support this project](support.md), and all active offers are listed at [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
+web-mirror is free. Hosting and cloud storage offers, CashPilot and the direct ways to back the work are on [Support this project](support.md).
 
 ## License
 
