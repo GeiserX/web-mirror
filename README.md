@@ -62,6 +62,20 @@ The full documentation is at [geiserx.github.io/web-mirror](https://geiserx.gith
 | [media-download](https://github.com/GeiserX/media-download) | Download all media files from any web page into a folder schema |
 | [n8n-nodes-way-cms](https://github.com/GeiserX/n8n-nodes-way-cms) (archived) | n8n community node for Way-CMS archived web content management |
 
+## Support this project
+
+**Disclosure.** The hosting and storage links below are affiliate links: if you sign up through them, the maintainer earns a commission at no extra cost to you.
+
+- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): 20% off your first plan (code `ZETQINFOOMAB`) for a Linux VPS to run scheduled mirrors and serve copies with nginx.
+- [Railway](https://railway.com?referralCode=QfZlHJ): $20 starter credit for managed Docker container hosting.
+- [pCloud](https://partner.pcloud.com/r/159820): encrypted cloud storage and WebDAV backup target (free 10 GB tier, lifetime and recurring plans) for storing mirrored archives.
+
+Full details are on the [Support this project](https://geiserx.github.io/web-mirror/support/) docs page, and all active offers are listed at [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
+
+[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on idle machines. Earnings depend on your country, ISP and hardware, and its sign-up links are referral links that support GeiserX projects too.
+
+A star on GitHub helps other people find the project. Direct support is open on [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) and [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+
 ## License
 
 [GPL-3.0-or-later](https://github.com/GeiserX/web-mirror/blob/main/LICENSE)
