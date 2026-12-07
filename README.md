@@ -64,17 +64,16 @@ The full documentation is at [geiserx.github.io/web-mirror](https://geiserx.gith
 
 ## Support this project
 
-**Disclosure.** The hosting and storage links below are affiliate links: if you sign up through them, the maintainer earns a commission at no extra cost to you.
+Some links below are referral links — using them supports this project at no extra cost to you.
 
-- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): 20% off your first plan (code `ZETQINFOOMAB`) for a Linux VPS to run scheduled mirrors and serve copies with nginx.
-- [Railway](https://railway.com?referralCode=QfZlHJ): $20 starter credit for managed Docker container hosting.
-- [pCloud](https://partner.pcloud.com/r/159820): encrypted cloud storage and WebDAV backup target (up to 10 GB free, lifetime and recurring plans) for storing mirrored archives.
+- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan, for a Linux VPS to run scheduled mirrors and serve copies with nginx.
+- [pCloud](https://partner.pcloud.com/r/159820): up to 10 GB free to start, for encrypted cloud storage and a WebDAV backup target for mirrored archives.
 
-Full details are on the [Support this project](https://geiserx.github.io/web-mirror/support/) docs page, and all active offers are listed at [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
+More offers are on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/) and on the [support page](https://geiserx.github.io/web-mirror/support/).
 
-[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on idle machines. Earnings depend on your country, ISP and hardware, and its sign-up links are referral links that support GeiserX projects too.
+[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware.
 
-A star on GitHub helps other people find the project. Direct support is open on [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) and [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+A star on GitHub helps other people find the project. You can also back the work on [GitHub Sponsors](https://github.com/sponsors/geiserx) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
 
 ## License
 
