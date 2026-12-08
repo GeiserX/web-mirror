@@ -80,9 +80,9 @@ The run above is the [Getting started](getting-started.md) path against `https:/
 - Something else: open an [issue](https://github.com/GeiserX/web-mirror/issues). A security problem goes through the [security policy](https://github.com/GeiserX/web-mirror/blob/main/SECURITY.md), never a public issue.
 - Running the tests and releasing: [Development](development.md). The other web-archiving tools: [Related projects](related.md).
 
-## Support this project
+## Useful tools & discounts
 
-web-mirror is free. Hosting and cloud storage offers, CashPilot and the direct ways to back the work are on [Support this project](support.md).
+Want a server to run scheduled mirrors, or encrypted off-site storage for the copies? See [Tools & Discounts](tools.md).
 
 ## License
 

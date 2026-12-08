@@ -62,18 +62,16 @@ The full documentation is at [geiserx.github.io/web-mirror](https://geiserx.gith
 | [media-download](https://github.com/GeiserX/media-download) | Download all media files from any web page into a folder schema |
 | [n8n-nodes-way-cms](https://github.com/GeiserX/n8n-nodes-way-cms) (archived) | n8n community node for Way-CMS archived web content management |
 
-## Support this project
+## Useful tools & discounts
 
-Some links below are referral links — using them supports this project at no extra cost to you.
+If you want a server to run scheduled mirrors or somewhere safe to keep the copies, these tools pair well with web-mirror:
 
-- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan, for a Linux VPS to run scheduled mirrors and serve copies with nginx.
-- [pCloud](https://partner.pcloud.com/r/159820): up to 10 GB free to start, for encrypted cloud storage and a WebDAV backup target for mirrored archives.
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run scheduled mirrors and serve the copies with nginx; **up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`).
+- **[pCloud](https://partner.pcloud.com/r/159820)** — encrypted off-site cloud storage for backups of your mirrored archives.
+- **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
+- More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)** and the docs page **[Tools & Discounts](https://geiserx.github.io/web-mirror/tools/)**.
 
-More offers are on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/) and on the [support page](https://geiserx.github.io/web-mirror/support/).
-
-[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware.
-
-A star on GitHub helps other people find the project. You can also back the work on [GitHub Sponsors](https://github.com/sponsors/geiserx) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+<sub>Some links above may be affiliate links — if you use them, the author may earn a small commission at no extra cost to you, which helps keep this project maintained. Direct support: [GitHub Sponsors](https://github.com/sponsors/geiserx) · [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).</sub>
 
 ## License
 
