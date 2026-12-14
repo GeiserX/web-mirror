@@ -22,7 +22,7 @@ pytest tests/ --cov=src
 
 ## Releases
 
-A release is a tag. Push `vX.Y.Z` on `main` and `docker-publish.yml` publishes the image as `X.Y.Z` and `vX.Y.Z`; a push to `main` that changes the image also moves `latest`. There is no version file; each release adds its entry to [`CHANGELOG.md`](https://github.com/GeiserX/web-mirror/blob/main/CHANGELOG.md), and after pushing the tag you create the GitHub release manually and paste that entry as its release notes.
+A release is a tag. Push `vX.Y.Z` on `main` and `docker-publish.yml` publishes the image as `X.Y.Z`, `vX.Y.Z`, `X.Y`, `X` and `latest`. A push to `main` that changes the image also moves `latest`, so pin `X.Y.Z` in deployments. There is no version file; each release adds its entry to [`CHANGELOG.md`](https://github.com/GeiserX/web-mirror/blob/main/CHANGELOG.md), and after pushing the tag you create the GitHub release manually and paste that entry as its release notes.
 
 ## The docs
 
