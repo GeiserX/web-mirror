@@ -1,4 +1,4 @@
-FROM selenium/standalone-edge:158.0
+FROM selenium/standalone-edge:159.0
 # lxml not working in python 3.12
 
 USER root
