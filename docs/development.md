@@ -1,3 +1,8 @@
+---
+title: "Run offline pytest, CI workflows, Docker releases, and docs"
+description: "Run the mocked pytest suite with coverage, review GitHub Actions workflows and tag-based Docker Hub releases, and build the strict Zensical docs site."
+---
+
 # Development
 
 ## Tests
