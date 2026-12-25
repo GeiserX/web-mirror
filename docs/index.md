@@ -1,6 +1,6 @@
 ---
 title: "Website mirror in Docker with Playwright Chromium and nginx"
-description: "Save JavaScript-rendered pages and HTML video files from a website as local HTML with headless Chromium in Docker, and serve the copy offline with nginx."
+description: "Save JavaScript-rendered pages as local HTML and download the videos in them, with headless Chromium in Docker. Serve the copy offline with nginx."
 hide:
   - navigation
 ---
