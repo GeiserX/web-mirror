@@ -1,3 +1,8 @@
+---
+title: "Output paths, offline nginx serving, and the Docker image"
+description: "See how pages and video files are laid out in /data, serve the copy with nginx, clear the SQLite cache between runs, or mount src/main2.py into Docker."
+---
+
 # Usage
 
 Every run does the same thing: it saves each page in the list and exits. What you change between runs is the list, in `src/main2.py` ([Configuration](configuration.md)).

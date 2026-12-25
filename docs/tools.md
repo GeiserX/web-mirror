@@ -1,3 +1,8 @@
+---
+title: "VPS hosting, off-site backups, and discounts for mirroring"
+description: "Optional VPS hosting for scheduled mirrors and encrypted cloud storage for archiving copies, plus companion projects and ways to support web-mirror."
+---
+
 # Useful tools & discounts
 
 Tools and discounts that pair well with web-mirror, from a server that runs scheduled mirrors to off-site storage for the copies. You do not need any of them to use web-mirror.

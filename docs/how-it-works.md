@@ -1,3 +1,8 @@
+---
+title: "How Playwright rendering, video downloads, and rewrites work"
+description: "Follow one container run from sitemap fetch and Chromium rendering to video downloads, root-relative link rewriting, what is skipped, and legacy scripts."
+---
+
 # How it works
 
 web-mirror is one Python script, [`src/main2.py`](https://github.com/GeiserX/web-mirror/blob/main/src/main2.py), about 90 lines. The Docker image runs it once and exits.

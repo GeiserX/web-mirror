@@ -1,3 +1,8 @@
+---
+title: "Fix Apple Silicon Rosetta, mount, ConnectionError, and video"
+description: "Solve amd64 build and Chromium crashes on Apple Silicon, empty /data mounts, placeholder ConnectionError failures, broken video src paths, and KeyError."
+---
+
 # Troubleshooting
 
 ## The build stops at the first step on an Apple Silicon Mac

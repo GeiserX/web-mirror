@@ -1,3 +1,8 @@
+---
+title: "Edit src/main2.py constants, URLs, and sitemap.xml mode"
+description: "Reference for the four URL lines, sitemap.xml toggle, language prefix, output folder, render wait, and User-Agent constants hardcoded in src/main2.py."
+---
+
 # Configuration
 
 web-mirror has no command-line flags, no environment variables and no config file. Every setting is a constant in [`src/main2.py`](https://github.com/GeiserX/web-mirror/blob/main/src/main2.py), the file the image runs (`CMD ["python3", "-u", "src/main2.py"]` in the [Dockerfile](https://github.com/GeiserX/web-mirror/blob/main/Dockerfile)). Change the file, then rebuild the image or mount the file into the published one (see [Usage](usage.md#use-the-published-image)).

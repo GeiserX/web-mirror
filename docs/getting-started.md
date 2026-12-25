@@ -1,3 +1,8 @@
+---
+title: "Configure src/main2.py, build the Docker image, and serve it"
+description: "Set your site URL and page list in src/main2.py, build and run the linux/amd64 Docker image (using Rosetta on Apple Silicon), and serve /data with nginx."
+---
+
 # Getting started
 
 ## What you need
