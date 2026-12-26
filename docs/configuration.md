@@ -44,7 +44,7 @@ A sitemap index (a sitemap that lists other sitemaps) is not followed: its `<loc
 | 25 | `requests_cache.install_cache(...)` | `/data/sitemap.sqlite` | caches the sitemap and video downloads with no expiry; see [Usage](usage.md#run-it-again) |
 | 51 | `time.sleep(3)` | 3 seconds | the wait after a page loads, before it is saved, so scripts can finish building it |
 | 83 | the `User-Agent` header | Chrome 58 on Windows 10 | sent by Chromium with every page request; the sitemap and video downloads use the `requests` library's default |
-| 86 | `p.chromium.launch()` | headless Chromium | the browser Playwright starts |
+| 88 | `p.chromium.launch(channel="chromium")` | full headless Chromium | the browser Playwright starts |
 
 ## Serving
 
