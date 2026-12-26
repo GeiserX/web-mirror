@@ -8,7 +8,7 @@ description: "Solve amd64 build and Chromium crashes on Apple Silicon, empty /da
 ## The build stops at the first step on an Apple Silicon Mac
 
 ```text
-Step 1/11 : FROM selenium/standalone-edge:153.0
+Step 1/13 : FROM selenium/standalone-edge:159.0
 no matching manifest for linux/arm64/v8 in the manifest list entries: no match for platform in manifest: not found
 ```
 

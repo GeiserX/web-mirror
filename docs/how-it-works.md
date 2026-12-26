@@ -57,7 +57,7 @@ The image runs `main2.py` only. The other three are earlier versions kept in the
 | `old_main.py` | a recursive crawl with undetected-chromedriver, following links that start with `/es` |
 | `old_video.py` | saves one video page and its video to the working folder |
 
-The image is built on `selenium/standalone-edge:153.0`, which brings Edge and Selenium for `main.py`, and adds every Playwright browser with `playwright install`; that is why it is about 1.9 GB and why it exists for amd64 only.
+The image is built on `selenium/standalone-edge:159.0`, which brings Edge and Selenium for `main.py`, and adds every Playwright browser with `playwright install`; that is why it is about 1.9 GB and why it exists for amd64 only.
 
 ## What talks to what
 

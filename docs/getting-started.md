@@ -9,7 +9,7 @@ description: "Set your site URL and page list in src/main2.py, build and run the
 
 - Docker.
 - About 2 GB of disk for the image.
-- An amd64 machine, or an Apple Silicon Mac whose Docker emulates amd64 with Rosetta, with `--platform linux/amd64` on every `docker build` and `docker run` below. The image's base, `selenium/standalone-edge:153.0`, has no arm64 build. Under QEMU emulation the image builds but Chromium crashes at launch, so on Colima start the VM with `--vm-type vz --vz-rosetta`, and in Docker Desktop turn on "Use Rosetta for x86_64/amd64 emulation on Apple Silicon" ([Troubleshooting](troubleshooting.md#chromium-crashes-at-launch-on-an-apple-silicon-mac)).
+- An amd64 machine, or an Apple Silicon Mac whose Docker emulates amd64 with Rosetta, with `--platform linux/amd64` on every `docker build` and `docker run` below. The image's base, `selenium/standalone-edge:159.0`, has no arm64 build. Under QEMU emulation the image builds but Chromium crashes at launch, so on Colima start the VM with `--vm-type vz --vz-rosetta`, and in Docker Desktop turn on "Use Rosetta for x86_64/amd64 emulation on Apple Silicon" ([Troubleshooting](troubleshooting.md#chromium-crashes-at-launch-on-an-apple-silicon-mac)).
 - A project folder Docker can mount. On a Mac, Docker runs in a VM that sees only the folders it shares; Colima shares your home folder by default.
 - The address of the site you want to copy, and the pages you want.
 
