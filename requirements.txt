@@ -4,4 +4,4 @@ certifi==2026.11.20
 requests-cache==1.4.0
 selenium==4.55.0
 lxml
-playwright==1.66.0
+playwright==1.66.1
